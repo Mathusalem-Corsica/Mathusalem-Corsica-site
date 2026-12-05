@@ -130,7 +130,28 @@ html { scroll-padding-top: 105px; }
   .hero-photo img { object-position: 72% 62%; }
 }
 
-@media (min-width: 801px) and (max-width: 1050px) {
+@media (min-width: 801px) and (max-width: 960px) {
+  .menu-toggle {
+    display: block;
+    padding: .55rem .7rem;
+    border: 1px solid var(--forest);
+    background: transparent;
+    font: 600 .8rem var(--sans);
+  }
+  .navigation {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    padding: 1rem 1.25rem 1.3rem;
+    background: #e7e4dc;
+    border-bottom: 1px solid #c9c5ba;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .navigation.open { display: flex; }
+}
+
+@media (min-width: 961px) and (max-width: 1050px) {
   .site-header { padding-inline: clamp(1.25rem, 3vw, 2rem); }
   .navigation { gap: .65rem; font-size: .79rem; }
   .navigation a:is(.nav-join,.nav-contact,.nav-donate) { padding-inline: .55rem; }
