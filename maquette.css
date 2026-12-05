@@ -160,7 +160,7 @@ html { scroll-padding-top: 105px; }
 }
 
 @media (min-width: 1250px) {
-  .site-header { padding-inline: clamp(1.25rem, 3vw, 5rem); }
+  .site-header { padding-inline-start: clamp(1.25rem, 8vw, 8rem); padding-inline-end: clamp(1.25rem, 3vw, 5rem); }
   .brand span { white-space: nowrap; }
   .brand br { display: none; }
   .brand em { margin-inline-start: .23em; }
