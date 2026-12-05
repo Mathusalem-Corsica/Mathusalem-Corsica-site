@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="maquette.css">
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -30,25 +31,22 @@
     </header>
 
     <main id="contenu">
-      <section id="accueil" class="hero" aria-labelledby="hero-title">
-        <div class="hero-orb hero-orb-one"></div>
-        <div class="hero-orb hero-orb-two"></div>
+      <section id="accueil" class="hero warm-hero" aria-labelledby="hero-title">
         <div class="hero-content">
           <p class="eyebrow">Solidarité · Fraternité · Présence</p>
-          <h1 id="hero-title">Ne laissons personne<br>au bord du chemin.</h1>
+          <h1 id="hero-title">Ne laissons personne au bord du chemin.</h1>
           <p class="hero-intro">Au-delà des colonnes, le lien demeure. Mathusalem Corsica est au service des Sœurs et des Frères que l'âge, la maladie ou les difficultés de la vie ont éloignés de la vie maçonnique.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#agir">Je souhaite aider</a>
-            <a class="button button-light" href="#signaler">Signaler une situation</a>
+            <a class="button button-primary" href="#signaler">Signaler une situation</a>
+            <a class="button button-light" href="#agir">Je souhaite aider</a>
           </div>
         </div>
-        <div class="hero-identity" aria-label="Mathusalem Corsica">
-          <img src="logo-mathusalem-corsica.png" alt="Logo Mathusalem Corsica">
-          <p>Mathusalem<br><em>Corsica</em></p>
-        </div>
-        <blockquote class="hero-quote">« J'ai été ce que vous êtes, vous serez ce que je suis. »</blockquote>
-        <div class="hero-horizon" aria-hidden="true"></div>
+        <figure class="hero-photo">
+          <img src="sentier-corse.webp" alt="" width="900" height="1050" fetchpriority="high">
+        </figure>
       </section>
+      <blockquote class="home-maxim">« J’ai été ce que vous êtes, vous serez ce que je suis. »</blockquote>
+
 
       <section id="mission" class="section mission" aria-labelledby="mission-title">
         <div class="section-heading">
@@ -104,7 +102,7 @@
           <p class="eyebrow">Un besoin autour de vous ?</p>
           <h2 id="signaler-title">Ne restons pas spectateurs.</h2>
           <p>Vous connaissez une Sœur ou un Frère isolé, malade, en difficulté ou éloigné de la vie maçonnique ? Contactez-nous. Chaque situation est étudiée avec discrétion, respect et fraternité.</p>
-          <p class="contact-email">Écrivez-nous : <strong>contact@mathusalem-corsica.fr</strong><br><span>ou : mathusalem.corsica@orange.fr</span></p>
+          <p class="contact-email">Écrivez-nous à <a href="mailto:contact@mathusalem-corsica.fr">contact@mathusalem-corsica.fr</a><br>ou à <a href="mailto:mathusalem.corsica@orange.fr">mathusalem.corsica@orange.fr</a></p>
         </div>
         <aside class="privacy-note">
           <span aria-hidden="true">✦</span>
