@@ -10,11 +10,17 @@
 
 html { scroll-padding-top: 105px; }
 .site-header {
-  min-height: 82px;
+  min-height: 94px;
   background: #e7e4dc;
   border-bottom-color: #c9c5ba;
 }
-.brand img { width: 62px; height: 62px; }
+.brand {
+  gap: .75rem;
+  font-size: 1.8rem;
+  line-height: .96;
+  letter-spacing: .035em;
+}
+.brand img { width: 78px; height: 78px; flex: none; }
 .navigation { font-size: .88rem; }
 .navigation a:is(.nav-join,.nav-contact,.nav-donate), .button { border-radius: 9px; box-shadow: none; }
 :focus-visible { outline: 3px solid #b45b32; outline-offset: 4px; }
@@ -97,6 +103,9 @@ html { scroll-padding-top: 105px; }
 .about-call, .site-footer { background: var(--forest); }
 
 @media (max-width: 800px) {
+  .site-header { min-height: 84px; }
+  .brand { font-size: 1.4rem; }
+  .brand img { width: 66px; height: 66px; }
   .navigation { background: #e7e4dc; border-bottom-color: #c9c5ba; }
 }
 @media (max-width: 850px) {
@@ -110,7 +119,7 @@ html { scroll-padding-top: 105px; }
   .warm-hero h1 { font-size: clamp(2.7rem, 11vw, 3.2rem); }
   .warm-hero .hero-intro { margin: 1.1rem 0 1.5rem; }
   .brand { letter-spacing: .035em; }
-  .brand img { width: 52px; height: 52px; }
+  .brand img { width: 60px; height: 60px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -119,4 +128,19 @@ html { scroll-padding-top: 105px; }
 
 @media (min-width: 851px) {
   .hero-photo img { object-position: 72% 62%; }
+}
+
+@media (min-width: 801px) and (max-width: 1050px) {
+  .site-header { padding-inline: clamp(1.25rem, 3vw, 2rem); }
+  .navigation { gap: .65rem; font-size: .79rem; }
+  .navigation a:is(.nav-join,.nav-contact,.nav-donate) { padding-inline: .55rem; }
+  .brand { font-size: 1.45rem; }
+  .brand img { width: 70px; height: 70px; }
+}
+
+@media (min-width: 1250px) {
+  .site-header { padding-inline: clamp(1.25rem, 3vw, 5rem); }
+  .brand span { white-space: nowrap; }
+  .brand br { display: none; }
+  .brand em { margin-inline-start: .23em; }
 }
