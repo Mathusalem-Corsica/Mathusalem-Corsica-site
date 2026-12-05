@@ -40,6 +40,8 @@ html { scroll-padding-top: 105px; }
   text-wrap: balance;
 }
 .warm-hero h1 br { display: none; }
+.warm-hero h1, .warm-hero .hero-intro { color: #1e3026; }
+.warm-hero .hero-intro { font-weight: 500; }
 .warm-hero .eyebrow { margin-bottom: 1.15rem; }
 .hero-intro { max-width: 46ch; font-size: clamp(1rem, 1.3vw, 1.13rem); }
 .hero-photo {
@@ -59,7 +61,7 @@ html { scroll-padding-top: 105px; }
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #fffcf6eb 0%, #fffcf6df 30%, #fffcf6b8 51%, #fffcf649 81%, #fffcf62b 100%);
+  background: linear-gradient(90deg, #fffcf6eb 0%, #fffcf6df 30%, #fffcf6ae 51%, #fffcf61f 81%, #fffcf608 100%);
 }
 .warm-hero .button-light { background: var(--paper); }
 .button-primary { background: var(--forest); color: var(--paper); border: 1px solid var(--forest); }
