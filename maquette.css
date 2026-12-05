@@ -116,3 +116,7 @@ html { scroll-padding-top: 105px; }
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+@media (min-width: 851px) {
+  .hero-photo img { object-position: 72% 62%; }
+}
